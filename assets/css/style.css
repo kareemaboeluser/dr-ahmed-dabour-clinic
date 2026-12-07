@@ -141,3 +141,18 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .js .h1 .mask>span{transform:none}
   .band img{clip-path:none}
 }
+
+/* accordion contents */
+.acc{border-top:1px solid var(--rule)}
+.acc__i{border-bottom:1px solid var(--rule)}
+.acc__b{display:flex;align-items:center;justify-content:space-between;gap:.6rem;width:100%;padding:.65rem 0;font-size:.92rem;color:var(--navy);text-align:start;transition:color .2s var(--ease)}
+.acc__b:hover{color:var(--ink)}
+.acc__x{width:12px;height:12px;flex:0 0 auto;stroke:var(--terra);stroke-width:1.4;fill:none;transition:transform .25s var(--ease)}
+.acc__b[aria-expanded="true"]{color:var(--ink);font-weight:500}
+.acc__b[aria-expanded="true"] .acc__x{transform:rotate(45deg)}
+.acc__p{overflow:hidden;max-height:0;transition:max-height .3s var(--ease)}
+.acc__p p{margin:0 0 .7rem;font-size:.84rem;line-height:1.8;color:var(--grey);font-weight:300}
+.acc__i.open .acc__p{max-height:220px}
+.hosp{grid-template-columns:repeat(3,1fr)}
+@media (max-width:1024px){.hosp{grid-template-columns:1fr 1fr}}
+@media (max-width:768px){.hosp{grid-template-columns:1fr}}
