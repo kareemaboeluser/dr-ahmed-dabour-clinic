@@ -156,3 +156,6 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .hosp{grid-template-columns:repeat(3,1fr)}
 @media (max-width:1024px){.hosp{grid-template-columns:1fr 1fr}}
 @media (max-width:768px){.hosp{grid-template-columns:1fr}}
+
+[id]{scroll-margin-top:78px}
+@media (max-width:640px){[id]{scroll-margin-top:66px}}
