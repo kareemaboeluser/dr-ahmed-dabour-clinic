@@ -159,3 +159,6 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 
 [id]{scroll-margin-top:78px}
 @media (max-width:640px){[id]{scroll-margin-top:66px}}
+
+.iband{margin:0 0 clamp(56px,7vw,96px);line-height:0}
+.iband img{width:100%;height:clamp(210px,44vw,400px);object-fit:cover;object-position:50% 50%;display:block}
